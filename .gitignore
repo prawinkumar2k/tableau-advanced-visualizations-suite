@@ -1,0 +1,5 @@
+# Tableau temporary files
+*.~twbr
+*.~twbx
+*.tmp
+*.log
